@@ -1,16 +1,86 @@
-## Hi there 👋
+<h1 align="center">👋 Hey, I'm Knack</h1>
 
-<!--
-**NikhilShet1/NIkhilShet1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=450&lines=Computer+Science+Student;Full+Stack+Developer;Exploring+Data+Science" alt="Typing intro" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<hr />
+
+<h2>🚀 Featured Projects</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧵 KariGhar</h3>
+      <p>Marketplace for rural Indian craftswomen, with six-language support, NGO partner dashboards and a live audio room.</p>
+      <p><code>React</code> <code>Vite</code> <code>Tailwind</code> <code>Node.js</code> <code>Supabase</code> <code>Razorpay</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📸 Smart Attendance System</h3>
+      <p>Face-recognition attendance with a realtime scan workflow.</p>
+      <p><code>ArcFace</code> <code>OpenCV</code> <code>MATLAB</code> <code>FastAPI</code> <code>React</code> <code>Supabase</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🍱 Food Demand Forecasting</h3>
+      <p>AI/ML food demand forecasting and waste reduction, built with Team Kappa.</p>
+      <p><code>AI/ML</code> <code>In progress</code></p>
+    </td>
+    <td valign="top">
+      <h3>📝 Quiz Generator</h3>
+      <p>Quiz app with teacher and student dashboards.</p>
+      <p><code>React</code> <code>TypeScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🛒 CampusKart</h3>
+      <p>Peer-to-peer campus marketplace.</p>
+    </td>
+    <td valign="top">
+      <h3>🌉 SkillBridge</h3>
+      <p>ADD ONE-LINE DESCRIPTION</p>
+      <p><code>JavaScript</code></p>
+    </td>
+  </tr>
+</table>
+
+<hr />
+
+<h2>🛠️ Skills</h2>
+
+<table align="center">
+  <tr>
+    <td><b>💻 Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=java,c,cpp,cs,js,ts,python,r" alt="Java, C, C++, C#, JavaScript, TypeScript, Python, R" />
+      <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🌐 Web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,fastapi" alt="React, Vite, Tailwind, Node.js, FastAPI" /></td>
+  </tr>
+  <tr>
+    <td><b>🤖 Data / ML</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" />
+      <img src="https://img.shields.io/badge/TinyML-FF6F00?style=for-the-badge" alt="TinyML" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>🔧 Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=supabase,git,vscode" alt="Supabase, Git, VS Code" /></td>
+  </tr>
+  <tr>
+    <td><b>📚 CS Core</b></td>
+    <td><code>DSA</code> <code>Operating Systems</code></td>
+  </tr>
+</table>
