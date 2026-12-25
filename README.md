@@ -79,7 +79,7 @@
   <tr>
     <td><b>🔧 Tools</b></td>
 <td>
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,git,vscode,antigravity,opencode" alt="Supabase, PostgreSQL, Git, VS Code, Antigravity, OpenCode" />
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,git,vscode" alt="Supabase, PostgreSQL, Git, VS Code" />
 </td>
   </tr>
   <tr>
