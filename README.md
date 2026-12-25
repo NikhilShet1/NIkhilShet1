@@ -78,7 +78,7 @@
   </tr>
   <tr>
     <td><b>🔧 Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=supabase,postgres,git,vscode" alt="Supabase, PostgreSQL, Git, VS Code" /></td>
+    <td><img src="https://skillicons.dev/icons?i=supabase,postgres,git,vscode" alt="Supabase, PostgreSQL, Git, VS Code,Antigravity,Opencode" /></td>
   </tr>
   <tr>
     <td><b>CS Core</b></td>
