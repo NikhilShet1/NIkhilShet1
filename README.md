@@ -43,11 +43,12 @@
     <td valign="top">
       <h3>🛒 CampusKart</h3>
       <p>Peer-to-peer campus marketplace.</p>
+      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>PLpgSQL</code></p>
     </td>
     <td valign="top">
       <h3>🌉 SkillBridge</h3>
-      <p>ADD ONE-LINE DESCRIPTION</p>
-      <p><code>JavaScript</code></p>
+      <p>Web platform connecting nearby households with trusted local workers such as carpenters, electricians, plumbers and technicians.</p>
+      <p><code>JavaScript</code> <code>PLpgSQL</code> <code>CSS</code> <code>HTML</code></p>
     </td>
   </tr>
 </table>
@@ -77,7 +78,7 @@
   </tr>
   <tr>
     <td><b>🔧 Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=supabase,git,vscode" alt="Supabase, Git, VS Code" /></td>
+    <td><img src="https://skillicons.dev/icons?i=supabase,postgres,git,vscode" alt="Supabase, PostgreSQL, Git, VS Code" /></td>
   </tr>
   <tr>
     <td><b>📚 CS Core</b></td>
