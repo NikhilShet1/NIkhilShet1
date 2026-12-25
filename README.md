@@ -1,7 +1,7 @@
 <h1 align="center">Hello, I'm Nikhil</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=450&lines=Computer+Science+Student;Full+Stack+Developer;Exploring+Data+Science" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=450&lines=Aspiring+Data+Science+Student;Exploring+Full+Stack+Development" alt="Typing intro" />
 </p>
 
 <p align="center">
