@@ -12,7 +12,7 @@
 
 <hr />
 <p align="center">
-  <img src="assets/coding.gif" width="400" alt="Coding animation" />
+  <img src="assets/Moving Pictures Hello GIF.gif" width="400" alt="Coding animation" />
 </p>
 <h2>Featured Projects</h2>
 
