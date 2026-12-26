@@ -11,7 +11,9 @@
 </p>
 
 <hr />
-
+<p align="center">
+  <img src="assets/coding.gif" width="400" alt="Coding animation" />
+</p>
 <h2>Featured Projects</h2>
 
 <table>
